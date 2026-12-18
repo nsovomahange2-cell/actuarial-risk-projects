@@ -1,0 +1,301 @@
+incident_id;incident_date;risk_id;entity;category;root_cause;loss_amount;severity
+I0001;2026-12-13;R088;PPS Group Services;Operational;Process failure;44300;Minor
+I0002;2026-04-22;R100;PPS Group Services;Operational;Control not performed;21900;Minor
+I0003;2026-09-06;R063;PPS Healthcare;Financial;System failure;68800;Moderate
+I0004;2026-08-07;R085;PPS Insurance;Operational;System failure;72100;Moderate
+I0005;2025-09-09;R132;PPS Group Services;Emerging;People error;167300;Moderate
+I0006;2026-03-11;R133;PPS Insurance;Emerging;Third-party failure;27200;Minor
+I0007;2025-07-08;R038;PPS Investments;Financial;Third-party failure;7300;Minor
+I0008;2025-10-19;R050;PPS Investments;Financial;Control not performed;46200;Minor
+I0009;2025-12-19;R016;PPS Group Services;Strategic;Third-party failure;83400;Moderate
+I0010;2026-09-19;R079;PPS Healthcare;Operational;Third-party failure;5300;Minor
+I0011;2025-10-09;R010;PPS Investments;Strategic;Process failure;189700;Moderate
+I0012;2025-06-19;R081;PPS Insurance;Operational;Control not performed;48400;Minor
+I0013;2025-09-19;R095;PPS Healthcare;Operational;Control not performed;12000;Minor
+I0014;2026-03-15;R061;PPS Insurance;Financial;System failure;83300;Moderate
+I0015;2026-02-24;R098;PPS Investments;Operational;Control not performed;185000;Moderate
+I0016;2026-08-15;R091;PPS Healthcare;Operational;Control not performed;19900;Minor
+I0017;2025-10-24;R008;PPS Group Services;Strategic;Third-party failure;5900;Minor
+I0018;2025-09-18;R089;PPS Insurance;Operational;Control not performed;27500;Minor
+I0019;2026-02-16;R058;PPS Investments;Financial;Third-party failure;32900;Minor
+I0020;2026-06-05;R077;PPS Insurance;Operational;Control not performed;85100;Moderate
+I0021;2025-03-07;R062;PPS Investments;Financial;People error;41700;Minor
+I0022;2026-06-17;R099;PPS Healthcare;Operational;Third-party failure;3500;Minor
+I0023;2025-09-16;R079;PPS Healthcare;Operational;Third-party failure;10100;Minor
+I0024;2026-11-18;R043;PPS Healthcare;Financial;Third-party failure;12000;Minor
+I0025;2026-05-07;R087;PPS Healthcare;Operational;System failure;136600;Moderate
+I0026;2025-03-19;R106;PPS Investments;Operational;Process failure;75000;Moderate
+I0027;2026-02-10;R066;PPS Investments;Financial;Control not performed;9200;Minor
+I0028;2025-05-20;R053;PPS Insurance;Financial;Control not performed;25100;Minor
+I0029;2025-03-06;R075;PPS Healthcare;Operational;Process failure;1900;Minor
+I0030;2025-01-11;R145;PPS Healthcare;Operational;Process failure;17600;Minor
+I0031;2026-09-25;R148;PPS Insurance;Financial;Third-party failure;5800;Minor
+I0032;2026-02-22;R097;PPS Insurance;Operational;System failure;23000;Minor
+I0033;2025-02-01;R135;PPS Healthcare;Emerging;Process failure;15800;Minor
+I0034;2025-02-01;R117;PPS Insurance;Emerging;Third-party failure;77200;Moderate
+I0035;2025-09-23;R075;PPS Healthcare;Operational;Process failure;13100;Minor
+I0036;2025-03-08;R029;PPS Insurance;Strategic;System failure;93900;Moderate
+I0037;2025-07-23;R096;PPS Group Services;Operational;External event;52100;Moderate
+I0038;2026-05-21;R088;PPS Group Services;Operational;External event;8400;Minor
+I0039;2025-05-02;R073;PPS Insurance;Operational;External event;29700;Minor
+I0040;2025-11-18;R053;PPS Insurance;Financial;Third-party failure;51200;Moderate
+I0041;2026-04-28;R077;PPS Insurance;Operational;Process failure;4800;Minor
+I0042;2026-12-05;R082;PPS Investments;Operational;Control not performed;51300;Moderate
+I0043;2025-03-23;R060;PPS Group Services;Financial;System failure;27600;Minor
+I0044;2025-05-14;R063;PPS Healthcare;Financial;System failure;272400;Major
+I0045;2026-09-16;R081;PPS Insurance;Operational;Process failure;225900;Moderate
+I0046;2026-03-20;R122;PPS Investments;Emerging;Control not performed;8800;Minor
+I0047;2026-11-10;R091;PPS Healthcare;Operational;Process failure;6600;Minor
+I0048;2025-02-20;R062;PPS Investments;Financial;System failure;43400;Minor
+I0049;2025-05-23;R061;PPS Insurance;Financial;External event;69200;Moderate
+I0050;2026-05-18;R081;PPS Insurance;Operational;Control not performed;32300;Minor
+I0051;2025-05-01;R050;PPS Investments;Financial;Process failure;38900;Minor
+I0052;2026-04-16;R050;PPS Investments;Financial;Process failure;200000;Moderate
+I0053;2026-02-05;R085;PPS Insurance;Operational;External event;12300;Minor
+I0054;2026-02-28;R027;PPS Healthcare;Strategic;Process failure;59000;Moderate
+I0055;2025-05-05;R083;PPS Healthcare;Operational;External event;107000;Moderate
+I0056;2025-05-05;R073;PPS Insurance;Operational;Control not performed;28600;Minor
+I0057;2025-01-23;R100;PPS Group Services;Operational;Third-party failure;63000;Moderate
+I0058;2026-01-24;R103;PPS Healthcare;Operational;Control not performed;101600;Moderate
+I0059;2025-08-14;R099;PPS Healthcare;Operational;Process failure;14600;Minor
+I0060;2026-07-18;R099;PPS Healthcare;Operational;Third-party failure;27400;Minor
+I0061;2025-12-19;R074;PPS Investments;Operational;External event;124900;Moderate
+I0062;2026-04-18;R097;PPS Insurance;Operational;People error;12700;Minor
+I0063;2026-11-21;R071;PPS Healthcare;Financial;Control not performed;178200;Moderate
+I0064;2025-01-17;R090;PPS Investments;Operational;System failure;24100;Minor
+I0065;2026-03-02;R069;PPS Insurance;Financial;System failure;72900;Moderate
+I0066;2026-04-26;R080;PPS Group Services;Operational;Process failure;19700;Minor
+I0067;2026-01-11;R019;PPS Healthcare;Strategic;External event;60800;Moderate
+I0068;2026-09-20;R056;PPS Group Services;Financial;People error;83700;Moderate
+I0069;2025-10-27;R147;PPS Insurance;Operational;Control not performed;17100;Minor
+I0070;2026-03-19;R054;PPS Investments;Financial;External event;16300;Minor
+I0071;2026-10-22;R099;PPS Healthcare;Operational;Third-party failure;33800;Minor
+I0072;2026-03-18;R096;PPS Group Services;Operational;External event;284800;Major
+I0073;2025-01-01;R101;PPS Insurance;Operational;System failure;14000;Minor
+I0074;2026-06-09;R082;PPS Investments;Operational;People error;114300;Moderate
+I0075;2025-02-15;R091;PPS Healthcare;Operational;Control not performed;90000;Moderate
+I0076;2025-10-05;R021;PPS Insurance;Strategic;System failure;25400;Minor
+I0077;2025-06-24;R023;PPS Healthcare;Strategic;Control not performed;51800;Moderate
+I0078;2026-04-21;R049;PPS Insurance;Financial;People error;212100;Moderate
+I0079;2026-04-12;R042;PPS Investments;Financial;External event;12400;Minor
+I0080;2025-09-29;R031;PPS Healthcare;Strategic;System failure;7500;Minor
+I0081;2025-12-29;R038;PPS Investments;Financial;External event;43400;Minor
+I0082;2025-09-08;R088;PPS Group Services;Operational;External event;23400;Minor
+I0083;2026-02-08;R047;PPS Healthcare;Financial;System failure;280800;Major
+I0084;2026-12-16;R146;PPS Group Services;Operational;Process failure;164600;Moderate
+I0085;2026-05-07;R098;PPS Investments;Operational;Third-party failure;2200;Minor
+I0086;2026-08-25;R087;PPS Healthcare;Operational;Third-party failure;67300;Moderate
+I0087;2026-08-24;R100;PPS Group Services;Operational;System failure;18200;Minor
+I0088;2026-06-29;R059;PPS Healthcare;Financial;Third-party failure;100400;Moderate
+I0089;2026-07-06;R142;PPS Investments;Emerging;External event;11600;Minor
+I0090;2026-11-20;R115;PPS Healthcare;Emerging;People error;26900;Minor
+I0091;2026-02-26;R101;PPS Insurance;Operational;External event;75900;Moderate
+I0092;2026-09-27;R082;PPS Investments;Operational;Process failure;36500;Minor
+I0093;2025-02-09;R116;PPS Group Services;Emerging;People error;99800;Moderate
+I0094;2026-06-24;R103;PPS Healthcare;Operational;Process failure;16100;Minor
+I0095;2026-03-12;R096;PPS Group Services;Operational;Third-party failure;10000;Minor
+I0096;2026-05-18;R138;PPS Investments;Emerging;External event;37900;Minor
+I0097;2025-07-29;R094;PPS Investments;Operational;Control not performed;53900;Moderate
+I0098;2026-11-28;R074;PPS Investments;Operational;External event;48400;Minor
+I0099;2026-10-04;R088;PPS Group Services;Operational;System failure;41000;Minor
+I0100;2026-05-10;R049;PPS Insurance;Financial;Process failure;4900;Minor
+I0101;2025-08-31;R048;PPS Group Services;Financial;Control not performed;28900;Minor
+I0102;2025-01-31;R101;PPS Insurance;Operational;Control not performed;33300;Minor
+I0103;2025-11-26;R106;PPS Investments;Operational;Process failure;210600;Moderate
+I0104;2025-08-04;R147;PPS Insurance;Operational;External event;344500;Major
+I0105;2025-10-29;R119;PPS Healthcare;Emerging;People error;71900;Moderate
+I0106;2026-09-05;R087;PPS Healthcare;Operational;System failure;6600;Minor
+I0107;2025-03-22;R028;PPS Group Services;Strategic;Third-party failure;102100;Moderate
+I0108;2025-03-11;R083;PPS Healthcare;Operational;System failure;21000;Minor
+I0109;2026-11-24;R142;PPS Investments;Emerging;External event;67300;Moderate
+I0110;2026-11-11;R106;PPS Investments;Operational;People error;17200;Minor
+I0111;2026-03-26;R083;PPS Healthcare;Operational;Control not performed;174900;Moderate
+I0112;2025-08-07;R081;PPS Insurance;Operational;People error;76700;Moderate
+I0113;2025-12-19;R052;PPS Group Services;Financial;Third-party failure;22400;Minor
+I0114;2026-10-02;R046;PPS Investments;Financial;External event;231100;Moderate
+I0115;2026-08-13;R023;PPS Healthcare;Strategic;External event;3100;Minor
+I0116;2026-04-05;R131;PPS Healthcare;Emerging;Control not performed;12100;Minor
+I0117;2025-10-23;R095;PPS Healthcare;Operational;People error;7000;Minor
+I0118;2025-11-07;R041;PPS Insurance;Financial;People error;46500;Minor
+I0119;2026-08-24;R077;PPS Insurance;Operational;Control not performed;36200;Minor
+I0120;2026-02-27;R016;PPS Group Services;Strategic;People error;3600;Minor
+I0121;2025-05-02;R051;PPS Healthcare;Financial;Process failure;27100;Minor
+I0122;2025-11-04;R102;PPS Investments;Operational;Process failure;67600;Moderate
+I0123;2026-04-22;R096;PPS Group Services;Operational;Third-party failure;112900;Moderate
+I0124;2025-04-23;R082;PPS Investments;Operational;Third-party failure;3300;Minor
+I0125;2026-10-04;R061;PPS Insurance;Financial;Process failure;6900;Minor
+I0126;2026-03-05;R096;PPS Group Services;Operational;Process failure;201700;Moderate
+I0127;2025-07-22;R146;PPS Group Services;Operational;Process failure;27900;Minor
+I0128;2026-07-15;R079;PPS Healthcare;Operational;People error;21600;Minor
+I0129;2025-12-27;R022;PPS Investments;Strategic;External event;129100;Moderate
+I0130;2025-01-03;R018;PPS Investments;Strategic;Control not performed;93500;Moderate
+I0131;2025-06-09;R026;PPS Investments;Strategic;Control not performed;5800;Minor
+I0132;2026-03-10;R146;PPS Group Services;Operational;People error;37600;Minor
+I0133;2026-06-12;R087;PPS Healthcare;Operational;Process failure;21600;Minor
+I0134;2026-11-17;R114;PPS Investments;Emerging;Control not performed;66400;Moderate
+I0135;2026-05-21;R045;PPS Insurance;Financial;Control not performed;17300;Minor
+I0136;2026-08-20;R059;PPS Healthcare;Financial;Process failure;62800;Moderate
+I0137;2026-10-25;R099;PPS Healthcare;Operational;Process failure;1200;Minor
+I0138;2026-06-28;R132;PPS Group Services;Emerging;External event;38700;Minor
+I0139;2026-04-01;R071;PPS Healthcare;Financial;Process failure;337300;Major
+I0140;2025-10-26;R020;PPS Group Services;Strategic;Control not performed;99700;Moderate
+I0141;2025-12-24;R123;PPS Healthcare;Emerging;People error;320600;Major
+I0142;2025-11-11;R063;PPS Healthcare;Financial;Third-party failure;69100;Moderate
+I0143;2026-02-27;R103;PPS Healthcare;Operational;People error;29800;Minor
+I0144;2025-06-27;R043;PPS Healthcare;Financial;Process failure;13600;Minor
+I0145;2026-01-20;R099;PPS Healthcare;Operational;Process failure;23000;Minor
+I0146;2026-09-01;R116;PPS Group Services;Emerging;External event;238200;Moderate
+I0147;2025-01-08;R101;PPS Insurance;Operational;People error;37900;Minor
+I0148;2025-09-14;R073;PPS Insurance;Operational;Control not performed;64600;Moderate
+I0149;2025-11-12;R101;PPS Insurance;Operational;External event;81200;Moderate
+I0150;2025-06-08;R040;PPS Group Services;Financial;People error;24600;Minor
+I0151;2026-04-29;R067;PPS Healthcare;Financial;Third-party failure;180300;Moderate
+I0152;2025-09-08;R078;PPS Investments;Operational;People error;2400;Minor
+I0153;2026-02-09;R127;PPS Healthcare;Emerging;People error;114800;Moderate
+I0154;2025-07-12;R042;PPS Investments;Financial;Third-party failure;57400;Moderate
+I0155;2026-05-18;R128;PPS Group Services;Emerging;People error;56500;Moderate
+I0156;2025-07-18;R107;PPS Healthcare;Operational;External event;25700;Minor
+I0157;2025-06-12;R147;PPS Insurance;Operational;External event;3700;Minor
+I0158;2026-11-21;R074;PPS Investments;Operational;System failure;128500;Moderate
+I0159;2026-08-13;R050;PPS Investments;Financial;Control not performed;39300;Minor
+I0160;2026-01-01;R056;PPS Group Services;Financial;People error;79200;Moderate
+I0161;2025-09-04;R111;PPS Healthcare;Emerging;Control not performed;41700;Minor
+I0162;2025-01-29;R147;PPS Insurance;Operational;External event;34700;Minor
+I0163;2025-07-10;R099;PPS Healthcare;Operational;People error;827600;Major
+I0164;2025-10-31;R083;PPS Healthcare;Operational;Process failure;22400;Minor
+I0165;2025-05-29;R063;PPS Healthcare;Financial;Control not performed;28900;Minor
+I0166;2026-10-20;R113;PPS Insurance;Emerging;External event;24900;Minor
+I0167;2025-10-23;R125;PPS Insurance;Emerging;Process failure;28600;Minor
+I0168;2025-12-05;R029;PPS Insurance;Strategic;Third-party failure;29700;Minor
+I0169;2026-04-25;R052;PPS Group Services;Financial;People error;24600;Minor
+I0170;2025-03-29;R113;PPS Insurance;Emerging;Third-party failure;11900;Minor
+I0171;2026-06-11;R118;PPS Investments;Emerging;Process failure;54500;Moderate
+I0172;2026-06-13;R067;PPS Healthcare;Financial;Process failure;20900;Minor
+I0173;2025-05-26;R062;PPS Investments;Financial;Control not performed;11800;Minor
+I0174;2025-05-16;R079;PPS Healthcare;Operational;People error;27300;Minor
+I0175;2025-11-14;R087;PPS Healthcare;Operational;People error;146100;Moderate
+I0176;2025-11-24;R030;PPS Investments;Strategic;System failure;75400;Moderate
+I0177;2025-08-31;R114;PPS Investments;Emerging;People error;162800;Moderate
+I0178;2025-02-05;R087;PPS Healthcare;Operational;External event;88200;Moderate
+I0179;2026-01-04;R105;PPS Insurance;Operational;External event;54100;Moderate
+I0180;2026-03-25;R054;PPS Investments;Financial;Process failure;75100;Moderate
+I0181;2026-02-10;R147;PPS Insurance;Operational;External event;4700;Minor
+I0182;2025-06-08;R103;PPS Healthcare;Operational;System failure;127900;Moderate
+I0183;2025-03-15;R071;PPS Healthcare;Financial;Third-party failure;48600;Minor
+I0184;2026-11-29;R146;PPS Group Services;Operational;Control not performed;170800;Moderate
+I0185;2026-07-12;R099;PPS Healthcare;Operational;Third-party failure;16200;Minor
+I0186;2025-05-18;R115;PPS Healthcare;Emerging;External event;23100;Minor
+I0187;2026-10-04;R015;PPS Healthcare;Strategic;Process failure;118200;Moderate
+I0188;2025-01-17;R018;PPS Investments;Strategic;People error;13800;Minor
+I0189;2026-10-18;R103;PPS Healthcare;Operational;System failure;5800;Minor
+I0190;2026-05-10;R065;PPS Insurance;Financial;Control not performed;9500;Minor
+I0191;2026-09-11;R085;PPS Insurance;Operational;Control not performed;67500;Moderate
+I0192;2025-08-07;R043;PPS Healthcare;Financial;People error;321500;Major
+I0193;2026-09-26;R148;PPS Insurance;Financial;People error;61200;Moderate
+I0194;2025-02-05;R084;PPS Group Services;Operational;People error;35200;Minor
+I0195;2025-01-20;R112;PPS Group Services;Emerging;People error;20200;Minor
+I0196;2025-03-11;R023;PPS Healthcare;Strategic;System failure;5900;Minor
+I0197;2026-08-02;R082;PPS Investments;Operational;People error;14500;Minor
+I0198;2026-04-26;R020;PPS Group Services;Strategic;Process failure;118500;Moderate
+I0199;2025-02-01;R129;PPS Insurance;Emerging;Third-party failure;41700;Minor
+I0200;2026-06-08;R080;PPS Group Services;Operational;Process failure;105700;Moderate
+I0201;2025-01-22;R022;PPS Investments;Strategic;Process failure;72100;Moderate
+I0202;2026-07-10;R024;PPS Group Services;Strategic;Control not performed;7600;Minor
+I0203;2025-01-02;R087;PPS Healthcare;Operational;Third-party failure;153600;Moderate
+I0204;2026-10-17;R024;PPS Group Services;Strategic;Process failure;114000;Moderate
+I0205;2026-08-18;R047;PPS Healthcare;Financial;Third-party failure;5900;Minor
+I0206;2026-03-16;R079;PPS Healthcare;Operational;Process failure;3600;Minor
+I0207;2025-06-13;R084;PPS Group Services;Operational;People error;33700;Minor
+I0208;2025-05-19;R090;PPS Investments;Operational;Control not performed;23600;Minor
+I0209;2026-09-27;R093;PPS Insurance;Operational;People error;32900;Minor
+I0210;2026-11-21;R074;PPS Investments;Operational;Third-party failure;33400;Minor
+I0211;2025-01-07;R093;PPS Insurance;Operational;Control not performed;56600;Moderate
+I0212;2025-09-24;R043;PPS Healthcare;Financial;Third-party failure;13300;Minor
+I0213;2025-06-24;R061;PPS Insurance;Financial;Control not performed;3900;Minor
+I0214;2026-09-22;R107;PPS Healthcare;Operational;People error;299000;Major
+I0215;2026-06-04;R042;PPS Investments;Financial;Control not performed;17700;Minor
+I0216;2025-11-16;R053;PPS Insurance;Financial;Third-party failure;84500;Moderate
+I0217;2025-08-10;R056;PPS Group Services;Financial;People error;39400;Minor
+I0218;2025-04-17;R082;PPS Investments;Operational;Control not performed;6300;Minor
+I0219;2025-06-23;R001;PPS Insurance;Strategic;Process failure;53300;Moderate
+I0220;2025-02-14;R010;PPS Investments;Strategic;Control not performed;16400;Minor
+I0221;2026-12-14;R081;PPS Insurance;Operational;Process failure;103800;Moderate
+I0222;2025-08-06;R044;PPS Group Services;Financial;Process failure;29800;Minor
+I0223;2026-06-28;R098;PPS Investments;Operational;Process failure;52800;Moderate
+I0224;2025-03-30;R107;PPS Healthcare;Operational;Process failure;141500;Moderate
+I0225;2026-08-14;R090;PPS Investments;Operational;Third-party failure;7900;Minor
+I0226;2026-07-24;R099;PPS Healthcare;Operational;External event;99300;Moderate
+I0227;2025-12-02;R076;PPS Group Services;Operational;Third-party failure;28200;Minor
+I0228;2026-06-07;R015;PPS Healthcare;Strategic;Third-party failure;31600;Minor
+I0229;2026-02-22;R079;PPS Healthcare;Operational;Control not performed;25700;Minor
+I0230;2025-03-16;R074;PPS Investments;Operational;Third-party failure;70300;Moderate
+I0231;2026-10-02;R091;PPS Healthcare;Operational;Control not performed;42100;Minor
+I0232;2025-08-23;R039;PPS Healthcare;Financial;Third-party failure;200300;Moderate
+I0233;2025-11-01;R054;PPS Investments;Financial;People error;41600;Minor
+I0234;2026-04-21;R108;PPS Group Services;Operational;External event;24900;Minor
+I0235;2025-02-19;R059;PPS Healthcare;Financial;Process failure;128800;Moderate
+I0236;2025-01-30;R077;PPS Insurance;Operational;Process failure;131100;Moderate
+I0237;2025-01-09;R145;PPS Healthcare;Operational;System failure;131600;Moderate
+I0238;2025-09-12;R061;PPS Insurance;Financial;System failure;149600;Moderate
+I0239;2026-09-17;R041;PPS Insurance;Financial;Control not performed;17700;Minor
+I0240;2026-04-02;R100;PPS Group Services;Operational;Control not performed;179900;Moderate
+I0241;2026-08-23;R089;PPS Insurance;Operational;External event;35400;Minor
+I0242;2025-09-13;R093;PPS Insurance;Operational;Control not performed;73900;Moderate
+I0243;2025-10-20;R013;PPS Insurance;Strategic;People error;20900;Minor
+I0244;2026-03-13;R078;PPS Investments;Operational;People error;4700;Minor
+I0245;2026-07-29;R002;PPS Investments;Strategic;People error;115500;Moderate
+I0246;2026-02-05;R056;PPS Group Services;Financial;Control not performed;78200;Moderate
+I0247;2025-11-29;R100;PPS Group Services;Operational;System failure;34100;Minor
+I0248;2025-08-19;R019;PPS Healthcare;Strategic;External event;35400;Minor
+I0249;2025-02-19;R064;PPS Group Services;Financial;Third-party failure;321900;Major
+I0250;2026-07-28;R150;PPS Investments;Strategic;External event;231300;Moderate
+I0251;2026-05-13;R147;PPS Insurance;Operational;External event;12000;Minor
+I0252;2026-04-06;R083;PPS Healthcare;Operational;Process failure;105500;Moderate
+I0253;2026-03-14;R102;PPS Investments;Operational;External event;69100;Moderate
+I0254;2026-02-23;R094;PPS Investments;Operational;Process failure;77100;Moderate
+I0255;2026-09-17;R081;PPS Insurance;Operational;Third-party failure;58800;Moderate
+I0256;2026-12-11;R120;PPS Group Services;Emerging;Process failure;71700;Moderate
+I0257;2025-03-22;R045;PPS Insurance;Financial;Control not performed;74700;Moderate
+I0258;2026-11-07;R112;PPS Group Services;Emerging;Process failure;364600;Major
+I0259;2026-06-23;R013;PPS Insurance;Strategic;Control not performed;22700;Minor
+I0260;2026-03-06;R124;PPS Group Services;Emerging;Process failure;67200;Moderate
+I0261;2026-03-01;R098;PPS Investments;Operational;Process failure;135900;Moderate
+I0262;2025-03-27;R080;PPS Group Services;Operational;Control not performed;76500;Moderate
+I0263;2026-12-10;R097;PPS Insurance;Operational;External event;21000;Minor
+I0264;2025-08-14;R081;PPS Insurance;Operational;System failure;54500;Moderate
+I0265;2026-05-31;R106;PPS Investments;Operational;System failure;62200;Moderate
+I0266;2026-12-05;R035;PPS Healthcare;Strategic;People error;28800;Minor
+I0267;2025-12-01;R085;PPS Insurance;Operational;Third-party failure;18700;Minor
+I0268;2026-07-16;R125;PPS Insurance;Emerging;People error;61600;Moderate
+I0269;2026-10-09;R142;PPS Investments;Emerging;System failure;189100;Moderate
+I0270;2025-03-28;R052;PPS Group Services;Financial;People error;33200;Minor
+I0271;2026-04-23;R057;PPS Insurance;Financial;Third-party failure;39200;Minor
+I0272;2026-03-16;R135;PPS Healthcare;Emerging;System failure;143300;Moderate
+I0273;2026-12-13;R072;PPS Group Services;Financial;Process failure;29100;Minor
+I0274;2025-11-18;R018;PPS Investments;Strategic;Control not performed;26600;Minor
+I0275;2026-08-13;R101;PPS Insurance;Operational;System failure;43900;Minor
+I0276;2025-04-13;R077;PPS Insurance;Operational;People error;24000;Minor
+I0277;2025-07-16;R102;PPS Investments;Operational;Process failure;19800;Minor
+I0278;2025-02-27;R082;PPS Investments;Operational;System failure;314400;Major
+I0279;2025-07-28;R084;PPS Group Services;Operational;Process failure;62200;Moderate
+I0280;2025-02-06;R078;PPS Investments;Operational;Control not performed;8300;Minor
+I0281;2025-03-17;R063;PPS Healthcare;Financial;Process failure;10300;Minor
+I0282;2025-07-31;R134;PPS Investments;Emerging;People error;39900;Minor
+I0283;2026-12-14;R097;PPS Insurance;Operational;Third-party failure;48000;Minor
+I0284;2026-05-24;R106;PPS Investments;Operational;System failure;91900;Moderate
+I0285;2025-12-02;R132;PPS Group Services;Emerging;System failure;5300;Minor
+I0286;2026-03-21;R057;PPS Insurance;Financial;People error;185400;Moderate
+I0287;2026-09-09;R140;PPS Group Services;Emerging;External event;16000;Minor
+I0288;2025-05-12;R122;PPS Investments;Emerging;System failure;44500;Minor
+I0289;2026-05-25;R084;PPS Group Services;Operational;People error;114400;Moderate
+I0290;2026-10-28;R089;PPS Insurance;Operational;Control not performed;6600;Minor
+I0291;2026-04-22;R036;PPS Group Services;Strategic;External event;78500;Moderate
+I0292;2026-10-05;R104;PPS Group Services;Operational;Control not performed;676800;Major
+I0293;2026-11-05;R045;PPS Insurance;Financial;Control not performed;30500;Minor
+I0294;2025-04-16;R087;PPS Healthcare;Operational;Process failure;23500;Minor
+I0295;2025-04-18;R038;PPS Investments;Financial;Control not performed;20600;Minor
+I0296;2025-08-11;R023;PPS Healthcare;Strategic;External event;68000;Moderate
+I0297;2025-01-26;R092;PPS Group Services;Operational;System failure;15000;Minor
+I0298;2025-09-02;R083;PPS Healthcare;Operational;Control not performed;13100;Minor
+I0299;2025-08-24;R097;PPS Insurance;Operational;Process failure;46400;Minor
+I0300;2026-01-27;R106;PPS Investments;Operational;External event;288300;Major

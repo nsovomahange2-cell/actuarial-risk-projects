@@ -1,0 +1,97 @@
+month;kri;value;amber_threshold;red_threshold;direction;status
+2025-12-31;Solvency cover ratio (%);177,6;165,0;150;Lower is worse;Green
+2026-01-31;Solvency cover ratio (%);169,3;165,0;150;Lower is worse;Green
+2026-02-28;Solvency cover ratio (%);162,6;165,0;150;Lower is worse;Amber
+2026-03-31;Solvency cover ratio (%);175,7;165,0;150;Lower is worse;Green
+2026-04-30;Solvency cover ratio (%);178,1;165,0;150;Lower is worse;Green
+2026-05-31;Solvency cover ratio (%);162,9;165,0;150;Lower is worse;Amber
+2026-06-30;Solvency cover ratio (%);162,3;165,0;150;Lower is worse;Amber
+2026-07-31;Solvency cover ratio (%);170,4;165,0;150;Lower is worse;Green
+2026-08-31;Solvency cover ratio (%);175,6;165,0;150;Lower is worse;Green
+2026-09-30;Solvency cover ratio (%);167,0;165,0;150;Lower is worse;Green
+2026-10-31;Solvency cover ratio (%);160,1;165,0;150;Lower is worse;Amber
+2026-11-30;Solvency cover ratio (%);152,2;165,0;150;Lower is worse;Amber
+2025-12-31;Staff turnover (%);14,8;13,0;16;Higher is worse;Amber
+2026-01-31;Staff turnover (%);13,1;13,0;16;Higher is worse;Amber
+2026-02-28;Staff turnover (%);9,9;13,0;16;Higher is worse;Green
+2026-03-31;Staff turnover (%);14,6;13,0;16;Higher is worse;Amber
+2026-04-30;Staff turnover (%);14,4;13,0;16;Higher is worse;Amber
+2026-05-31;Staff turnover (%);12,4;13,0;16;Higher is worse;Green
+2026-06-30;Staff turnover (%);13,1;13,0;16;Higher is worse;Amber
+2026-07-31;Staff turnover (%);15,5;13,0;16;Higher is worse;Amber
+2026-08-31;Staff turnover (%);17,8;13,0;16;Higher is worse;Red
+2026-09-30;Staff turnover (%);15,8;13,0;16;Higher is worse;Amber
+2026-10-31;Staff turnover (%);16,5;13,0;16;Higher is worse;Red
+2026-11-30;Staff turnover (%);18,9;13,0;16;Higher is worse;Red
+2025-12-31;System downtime (hours/month);1,5;8,0;12;Higher is worse;Green
+2026-01-31;System downtime (hours/month);6,0;8,0;12;Higher is worse;Green
+2026-02-28;System downtime (hours/month);5,7;8,0;12;Higher is worse;Green
+2026-03-31;System downtime (hours/month);9,2;8,0;12;Higher is worse;Amber
+2026-04-30;System downtime (hours/month);2,4;8,0;12;Higher is worse;Green
+2026-05-31;System downtime (hours/month);7,1;8,0;12;Higher is worse;Green
+2026-06-30;System downtime (hours/month);2,2;8,0;12;Higher is worse;Green
+2026-07-31;System downtime (hours/month);8,3;8,0;12;Higher is worse;Amber
+2026-08-31;System downtime (hours/month);5,8;8,0;12;Higher is worse;Green
+2026-09-30;System downtime (hours/month);5,7;8,0;12;Higher is worse;Green
+2026-10-31;System downtime (hours/month);10,0;8,0;12;Higher is worse;Amber
+2026-11-30;System downtime (hours/month);6,4;8,0;12;Higher is worse;Green
+2025-12-31;Claims turnaround (days);6,0;8,0;10;Higher is worse;Green
+2026-01-31;Claims turnaround (days);5,8;8,0;10;Higher is worse;Green
+2026-02-28;Claims turnaround (days);6,0;8,0;10;Higher is worse;Green
+2026-03-31;Claims turnaround (days);5,7;8,0;10;Higher is worse;Green
+2026-04-30;Claims turnaround (days);5,1;8,0;10;Higher is worse;Green
+2026-05-31;Claims turnaround (days);5,7;8,0;10;Higher is worse;Green
+2026-06-30;Claims turnaround (days);3,4;8,0;10;Higher is worse;Green
+2026-07-31;Claims turnaround (days);6,3;8,0;10;Higher is worse;Green
+2026-08-31;Claims turnaround (days);7,8;8,0;10;Higher is worse;Green
+2026-09-30;Claims turnaround (days);4,7;8,0;10;Higher is worse;Green
+2026-10-31;Claims turnaround (days);7,4;8,0;10;Higher is worse;Green
+2026-11-30;Claims turnaround (days);6,3;8,0;10;Higher is worse;Green
+2025-12-31;Lapse rate (%);7,1;9,5;11;Higher is worse;Green
+2026-01-31;Lapse rate (%);7,0;9,5;11;Higher is worse;Green
+2026-02-28;Lapse rate (%);5,5;9,5;11;Higher is worse;Green
+2026-03-31;Lapse rate (%);9,6;9,5;11;Higher is worse;Amber
+2026-04-30;Lapse rate (%);6,9;9,5;11;Higher is worse;Green
+2026-05-31;Lapse rate (%);7,6;9,5;11;Higher is worse;Green
+2026-06-30;Lapse rate (%);9,9;9,5;11;Higher is worse;Amber
+2026-07-31;Lapse rate (%);9,6;9,5;11;Higher is worse;Amber
+2026-08-31;Lapse rate (%);8,7;9,5;11;Higher is worse;Green
+2026-09-30;Lapse rate (%);8,9;9,5;11;Higher is worse;Green
+2026-10-31;Lapse rate (%);9,4;9,5;11;Higher is worse;Green
+2026-11-30;Lapse rate (%);10,3;9,5;11;Higher is worse;Amber
+2025-12-31;Cyber incidents (count);0,0;7,0;10;Higher is worse;Green
+2026-01-31;Cyber incidents (count);8,9;7,0;10;Higher is worse;Amber
+2026-02-28;Cyber incidents (count);3,7;7,0;10;Higher is worse;Green
+2026-03-31;Cyber incidents (count);7,7;7,0;10;Higher is worse;Amber
+2026-04-30;Cyber incidents (count);5,2;7,0;10;Higher is worse;Green
+2026-05-31;Cyber incidents (count);9,1;7,0;10;Higher is worse;Amber
+2026-06-30;Cyber incidents (count);5,2;7,0;10;Higher is worse;Green
+2026-07-31;Cyber incidents (count);3,3;7,0;10;Higher is worse;Green
+2026-08-31;Cyber incidents (count);5,9;7,0;10;Higher is worse;Green
+2026-09-30;Cyber incidents (count);8,7;7,0;10;Higher is worse;Amber
+2026-10-31;Cyber incidents (count);5,2;7,0;10;Higher is worse;Green
+2026-11-30;Cyber incidents (count);6,0;7,0;10;Higher is worse;Green
+2025-12-31;Overdue risk actions (%);9,8;20,0;30;Higher is worse;Green
+2026-01-31;Overdue risk actions (%);22,4;20,0;30;Higher is worse;Amber
+2026-02-28;Overdue risk actions (%);9,8;20,0;30;Higher is worse;Green
+2026-03-31;Overdue risk actions (%);8,5;20,0;30;Higher is worse;Green
+2026-04-30;Overdue risk actions (%);7,5;20,0;30;Higher is worse;Green
+2026-05-31;Overdue risk actions (%);12,5;20,0;30;Higher is worse;Green
+2026-06-30;Overdue risk actions (%);15,9;20,0;30;Higher is worse;Green
+2026-07-31;Overdue risk actions (%);9,1;20,0;30;Higher is worse;Green
+2026-08-31;Overdue risk actions (%);23,7;20,0;30;Higher is worse;Amber
+2026-09-30;Overdue risk actions (%);18,6;20,0;30;Higher is worse;Green
+2026-10-31;Overdue risk actions (%);28,0;20,0;30;Higher is worse;Amber
+2026-11-30;Overdue risk actions (%);10,3;20,0;30;Higher is worse;Green
+2025-12-31;Complaints per 1,000 members;3,1;4,0;5;Higher is worse;Green
+2026-01-31;Complaints per 1,000 members;3,2;4,0;5;Higher is worse;Green
+2026-02-28;Complaints per 1,000 members;3,9;4,0;5;Higher is worse;Green
+2026-03-31;Complaints per 1,000 members;4,5;4,0;5;Higher is worse;Amber
+2026-04-30;Complaints per 1,000 members;2,4;4,0;5;Higher is worse;Green
+2026-05-31;Complaints per 1,000 members;3,8;4,0;5;Higher is worse;Green
+2026-06-30;Complaints per 1,000 members;3,8;4,0;5;Higher is worse;Green
+2026-07-31;Complaints per 1,000 members;3,1;4,0;5;Higher is worse;Green
+2026-08-31;Complaints per 1,000 members;3,4;4,0;5;Higher is worse;Green
+2026-09-30;Complaints per 1,000 members;4,0;4,0;5;Higher is worse;Amber
+2026-10-31;Complaints per 1,000 members;3,8;4,0;5;Higher is worse;Green
+2026-11-30;Complaints per 1,000 members;5,1;4,0;5;Higher is worse;Red

@@ -1,0 +1,9 @@
+entity;cause;n;risks;merge_action
+PPS Group Services;Weak vendor oversight;2;R092: Third-party service failure | R146: Risk of third-party service failure;Merge into one risk
+PPS Healthcare;Control gaps;2;R095: Fraud by staff or members | R145: Risk of fraud by staff or members;Merge into one risk
+PPS Healthcare;Disability claim inflation;2;R043: Adverse morbidity experience | R151: Risk of adverse morbidity experience;Merge into one risk
+PPS Insurance;Manual processes;2;R085: Claims processing errors | R147: Risk of claims processing errors;Merge into one risk
+PPS Insurance;Market volatility;2;R049: Equity market decline | R148: Risk of equity market decline;Merge into one risk
+PPS Investments;Key-person dependency;2;R034: Leadership succession gaps | R152: Risk of leadership succession gaps;Merge into one risk
+PPS Investments;Mismatch of assets and liabilities;2;R054: Interest rate movements | R149: Risk of interest rate movements;Merge into one risk
+PPS Investments;Weak execution capacity;2;R006: Failure to deliver strategy | R150: Risk of failure to deliver strategy;Merge into one risk

@@ -1,0 +1,153 @@
+risk_id;category;risk_title;cause;entity;owner;inherent_likelihood;inherent_impact;control_effectiveness;residual_likelihood;residual_impact;inherent_score;residual_score;residual_rating;last_review_date;review_overdue
+R001;Strategic;Loss of market share;Competitor pricing pressure;PPS Insurance;Head of Investments;2;2;Partially effective;1;2;4;2;Low;2026-11-11;No
+R002;Strategic;Loss of market share;Competitor pricing pressure;PPS Investments;Head of Compliance;5;4;Partially effective;4;4;20;16;Critical;2026-08-27;No
+R003;Strategic;Loss of market share;Competitor pricing pressure;PPS Healthcare;CFO;5;2;Partially effective;4;2;10;8;Medium;2026-09-26;No
+R004;Strategic;Loss of market share;Competitor pricing pressure;PPS Group Services;Head of HR;3;5;Effective;1;5;15;5;Medium;2026-01-02;Yes
+R005;Strategic;Failure to deliver strategy;Weak execution capacity;PPS Insurance;Head of IT;4;5;Partially effective;3;5;20;15;High;2025-12-18;Yes
+R006;Strategic;Failure to deliver strategy;Weak execution capacity;PPS Investments;Head of IT;5;3;Effective;3;3;15;9;Medium;2026-04-06;Yes
+R007;Strategic;Failure to deliver strategy;Weak execution capacity;PPS Healthcare;Head of Investments;3;3;Partially effective;2;3;9;6;Medium;2026-04-07;Yes
+R008;Strategic;Failure to deliver strategy;Weak execution capacity;PPS Group Services;Head of Investments;2;2;Partially effective;1;2;4;2;Low;2026-09-14;No
+R009;Strategic;Reputational damage;Negative media or social coverage;PPS Insurance;Head of Compliance;2;3;Effective;1;3;6;3;Low;2026-01-03;Yes
+R010;Strategic;Reputational damage;Negative media or social coverage;PPS Investments;CFO;3;5;Partially effective;2;5;15;10;High;2026-07-09;No
+R011;Strategic;Reputational damage;Negative media or social coverage;PPS Healthcare;Head of HR;3;4;Partially effective;2;4;12;8;Medium;2025-11-20;Yes
+R012;Strategic;Reputational damage;Negative media or social coverage;PPS Group Services;Head of Investments;3;2;Effective;1;2;6;2;Low;2026-02-08;Yes
+R013;Strategic;Poor product-market fit;Changing member needs;PPS Insurance;Head of Actuarial;4;2;Partially effective;3;2;8;6;Medium;2025-12-13;Yes
+R014;Strategic;Poor product-market fit;Changing member needs;PPS Investments;CFO;2;2;Effective;1;2;4;2;Low;2026-11-24;No
+R015;Strategic;Poor product-market fit;Changing member needs;PPS Healthcare;Head of HR;2;3;Ineffective;2;3;6;6;Medium;2026-10-20;No
+R016;Strategic;Poor product-market fit;Changing member needs;PPS Group Services;Head of Claims;4;2;Partially effective;3;2;8;6;Medium;2026-12-07;No
+R017;Strategic;Merger or partnership failure;Misaligned objectives;PPS Insurance;Head of Claims;4;5;Effective;2;5;20;10;High;2026-09-13;No
+R018;Strategic;Merger or partnership failure;Misaligned objectives;PPS Investments;Head of Actuarial;4;3;Partially effective;3;3;12;9;Medium;2026-05-04;Yes
+R019;Strategic;Merger or partnership failure;Misaligned objectives;PPS Healthcare;Head of Investments;2;3;Effective;1;3;6;3;Low;2026-01-14;Yes
+R020;Strategic;Merger or partnership failure;Misaligned objectives;PPS Group Services;Head of HR;4;3;Partially effective;3;3;12;9;Medium;2026-09-01;No
+R021;Strategic;Brand erosion with younger professionals;Weak digital engagement;PPS Insurance;Head of Compliance;2;4;Partially effective;1;4;8;4;Low;2026-04-01;Yes
+R022;Strategic;Brand erosion with younger professionals;Weak digital engagement;PPS Investments;Head of Actuarial;4;4;Partially effective;3;4;16;12;High;2026-05-02;Yes
+R023;Strategic;Brand erosion with younger professionals;Weak digital engagement;PPS Healthcare;Head of Investments;5;2;Ineffective;5;2;10;10;High;2026-10-14;No
+R024;Strategic;Brand erosion with younger professionals;Weak digital engagement;PPS Group Services;Head of Investments;4;2;Effective;2;2;8;4;Low;2026-12-08;No
+R025;Strategic;Over-reliance on one distribution channel;Limited channel diversification;PPS Insurance;Head of Compliance;4;5;Partially effective;3;5;20;15;High;2026-04-07;Yes
+R026;Strategic;Over-reliance on one distribution channel;Limited channel diversification;PPS Investments;Head of Actuarial;2;5;Effective;1;5;10;5;Medium;2026-04-24;Yes
+R027;Strategic;Over-reliance on one distribution channel;Limited channel diversification;PPS Healthcare;Head of IT;3;2;Effective;1;2;6;2;Low;2026-10-10;No
+R028;Strategic;Over-reliance on one distribution channel;Limited channel diversification;PPS Group Services;Head of Investments;3;5;Partially effective;2;5;15;10;High;2026-12-11;No
+R029;Strategic;Slow response to regulatory change;Weak horizon scanning;PPS Insurance;Head of Claims;4;4;Partially effective;3;4;16;12;High;2025-12-12;Yes
+R030;Strategic;Slow response to regulatory change;Weak horizon scanning;PPS Investments;Head of HR;4;4;Ineffective;4;4;16;16;Critical;2026-08-13;No
+R031;Strategic;Slow response to regulatory change;Weak horizon scanning;PPS Healthcare;Head of IT;3;2;Partially effective;2;2;6;4;Low;2026-09-23;No
+R032;Strategic;Slow response to regulatory change;Weak horizon scanning;PPS Group Services;Head of Compliance;3;4;Effective;1;4;12;4;Low;2026-04-10;Yes
+R033;Strategic;Leadership succession gaps;Key-person dependency;PPS Insurance;Head of Compliance;5;5;Ineffective;5;5;25;25;Critical;2026-09-02;No
+R034;Strategic;Leadership succession gaps;Key-person dependency;PPS Investments;Head of Investments;3;4;Effective;1;4;12;4;Low;2026-10-28;No
+R035;Strategic;Leadership succession gaps;Key-person dependency;PPS Healthcare;Head of Distribution;4;4;Effective;2;4;16;8;Medium;2026-07-23;No
+R036;Strategic;Leadership succession gaps;Key-person dependency;PPS Group Services;Head of Actuarial;2;3;Partially effective;1;3;6;3;Low;2026-09-06;No
+R037;Financial;Adverse mortality experience;Higher than expected claims;PPS Insurance;Head of Actuarial;3;5;Effective;1;5;15;5;Medium;2026-08-17;No
+R038;Financial;Adverse mortality experience;Higher than expected claims;PPS Investments;Head of Investments;2;3;Effective;1;3;6;3;Low;2026-10-17;No
+R039;Financial;Adverse mortality experience;Higher than expected claims;PPS Healthcare;Head of Distribution;2;3;Ineffective;2;3;6;6;Medium;2026-06-12;Yes
+R040;Financial;Adverse mortality experience;Higher than expected claims;PPS Group Services;Head of Actuarial;4;2;Effective;2;2;8;4;Low;2026-01-14;Yes
+R041;Financial;Adverse morbidity experience;Disability claim inflation;PPS Insurance;Head of IT;5;5;Ineffective;5;5;25;25;Critical;2026-04-20;Yes
+R042;Financial;Adverse morbidity experience;Disability claim inflation;PPS Investments;Head of Distribution;3;5;Partially effective;2;5;15;10;High;2026-06-01;Yes
+R043;Financial;Adverse morbidity experience;Disability claim inflation;PPS Healthcare;Head of Actuarial;3;3;Effective;1;3;9;3;Low;2025-12-24;Yes
+R044;Financial;Adverse morbidity experience;Disability claim inflation;PPS Group Services;Head of Claims;5;4;Effective;3;4;20;12;High;2026-04-24;Yes
+R045;Financial;Elevated lapses;Member affordability pressure;PPS Insurance;Head of Actuarial;3;2;Effective;1;2;6;2;Low;2025-11-16;Yes
+R046;Financial;Elevated lapses;Member affordability pressure;PPS Investments;CFO;2;3;Ineffective;2;3;6;6;Medium;2026-02-10;Yes
+R047;Financial;Elevated lapses;Member affordability pressure;PPS Healthcare;Head of HR;5;5;Effective;3;5;25;15;High;2025-11-19;Yes
+R048;Financial;Elevated lapses;Member affordability pressure;PPS Group Services;Head of HR;2;5;Effective;1;5;10;5;Medium;2026-10-17;No
+R049;Financial;Equity market decline;Market volatility;PPS Insurance;Head of Compliance;3;2;Effective;1;2;6;2;Low;2025-11-18;Yes
+R050;Financial;Equity market decline;Market volatility;PPS Investments;Head of HR;5;4;Ineffective;5;4;20;20;Critical;2026-05-06;Yes
+R051;Financial;Equity market decline;Market volatility;PPS Healthcare;CFO;4;5;Effective;2;5;20;10;High;2026-08-29;No
+R052;Financial;Equity market decline;Market volatility;PPS Group Services;Head of Investments;2;3;Partially effective;1;3;6;3;Low;2026-02-28;Yes
+R053;Financial;Interest rate movements;Mismatch of assets and liabilities;PPS Insurance;Head of IT;3;5;Effective;1;5;15;5;Medium;2026-03-04;Yes
+R054;Financial;Interest rate movements;Mismatch of assets and liabilities;PPS Investments;Head of IT;3;3;Ineffective;3;3;9;9;Medium;2026-02-12;Yes
+R055;Financial;Interest rate movements;Mismatch of assets and liabilities;PPS Healthcare;Head of Actuarial;3;3;Partially effective;2;3;9;6;Medium;2026-10-17;No
+R056;Financial;Interest rate movements;Mismatch of assets and liabilities;PPS Group Services;Head of IT;4;4;Effective;2;4;16;8;Medium;2026-10-31;No
+R057;Financial;Credit default on investments;Counterparty weakness;PPS Insurance;Head of Actuarial;5;4;Ineffective;5;4;20;20;Critical;2026-02-04;Yes
+R058;Financial;Credit default on investments;Counterparty weakness;PPS Investments;CFO;2;2;Effective;1;2;4;2;Low;2026-03-04;Yes
+R059;Financial;Credit default on investments;Counterparty weakness;PPS Healthcare;Head of Actuarial;2;5;Partially effective;1;5;10;5;Medium;2026-09-11;No
+R060;Financial;Credit default on investments;Counterparty weakness;PPS Group Services;Head of Actuarial;5;2;Partially effective;4;2;10;8;Medium;2026-05-08;Yes
+R061;Financial;Inadequate capital buffer;Poor capital planning;PPS Insurance;Head of HR;5;2;Effective;3;2;10;6;Medium;2026-07-15;No
+R062;Financial;Inadequate capital buffer;Poor capital planning;PPS Investments;Head of Investments;5;3;Effective;3;3;15;9;Medium;2026-04-19;Yes
+R063;Financial;Inadequate capital buffer;Poor capital planning;PPS Healthcare;Head of Distribution;3;4;Effective;1;4;12;4;Low;2026-05-23;Yes
+R064;Financial;Inadequate capital buffer;Poor capital planning;PPS Group Services;Head of Compliance;2;4;Effective;1;4;8;4;Low;2025-12-23;Yes
+R065;Financial;Liquidity shortfall;Mismatch of cash inflows and outflows;PPS Insurance;Head of Compliance;2;2;Effective;1;2;4;2;Low;2026-11-04;No
+R066;Financial;Liquidity shortfall;Mismatch of cash inflows and outflows;PPS Investments;Head of Compliance;3;2;Effective;1;2;6;2;Low;2026-02-14;Yes
+R067;Financial;Liquidity shortfall;Mismatch of cash inflows and outflows;PPS Healthcare;Head of Investments;2;5;Ineffective;2;5;10;10;High;2026-06-17;Yes
+R068;Financial;Liquidity shortfall;Mismatch of cash inflows and outflows;PPS Group Services;Head of Investments;5;3;Effective;3;3;15;9;Medium;2026-05-15;Yes
+R069;Financial;Expense overruns;Weak cost control;PPS Insurance;Head of Claims;3;2;Partially effective;2;2;6;4;Low;2026-02-13;Yes
+R070;Financial;Expense overruns;Weak cost control;PPS Investments;CFO;4;2;Effective;2;2;8;4;Low;2026-01-08;Yes
+R071;Financial;Expense overruns;Weak cost control;PPS Healthcare;Head of IT;3;4;Effective;1;4;12;4;Low;2026-02-03;Yes
+R072;Financial;Expense overruns;Weak cost control;PPS Group Services;Head of Actuarial;4;3;Partially effective;3;3;12;9;Medium;2026-03-13;Yes
+R073;Operational;Cyber attack;Weak access controls;PPS Insurance;Head of Distribution;5;5;Ineffective;5;5;25;25;Critical;2026-04-29;Yes
+R074;Operational;Cyber attack;Weak access controls;PPS Investments;Head of Investments;5;4;Partially effective;4;4;20;16;Critical;2025-12-02;Yes
+R075;Operational;Cyber attack;Weak access controls;PPS Healthcare;Head of Investments;5;2;Effective;3;2;10;6;Medium;2026-09-25;No
+R076;Operational;Cyber attack;Weak access controls;PPS Group Services;Head of Compliance;4;3;Ineffective;4;3;12;12;High;2026-10-10;No
+R077;Operational;Core system outage;Ageing infrastructure;PPS Insurance;Head of Investments;5;4;Effective;3;4;20;12;High;2026-10-25;No
+R078;Operational;Core system outage;Ageing infrastructure;PPS Investments;Head of Actuarial;2;2;Effective;1;2;4;2;Low;2026-10-03;No
+R079;Operational;Core system outage;Ageing infrastructure;PPS Healthcare;Head of Distribution;2;2;Partially effective;1;2;4;2;Low;2026-11-01;No
+R080;Operational;Core system outage;Ageing infrastructure;PPS Group Services;Head of Compliance;3;2;Ineffective;3;2;6;6;Medium;2026-02-07;Yes
+R081;Operational;Data breach of member information;Inadequate data protection;PPS Insurance;Head of IT;5;5;Partially effective;4;5;25;20;Critical;2026-10-07;No
+R082;Operational;Data breach of member information;Inadequate data protection;PPS Investments;CFO;3;2;Partially effective;2;2;6;4;Low;2026-11-09;No
+R083;Operational;Data breach of member information;Inadequate data protection;PPS Healthcare;Head of IT;2;5;Effective;1;5;10;5;Medium;2026-06-14;Yes
+R084;Operational;Data breach of member information;Inadequate data protection;PPS Group Services;Head of IT;3;3;Partially effective;2;3;9;6;Medium;2025-12-05;Yes
+R085;Operational;Claims processing errors;Manual processes;PPS Insurance;Head of IT;5;4;Ineffective;5;4;20;20;Critical;2026-05-26;Yes
+R086;Operational;Claims processing errors;Manual processes;PPS Investments;CFO;5;2;Ineffective;5;2;10;10;High;2025-11-18;Yes
+R087;Operational;Claims processing errors;Manual processes;PPS Healthcare;Head of IT;3;3;Partially effective;2;3;9;6;Medium;2026-11-12;No
+R088;Operational;Claims processing errors;Manual processes;PPS Group Services;Head of IT;3;4;Effective;1;4;12;4;Low;2026-09-26;No
+R089;Operational;Third-party service failure;Weak vendor oversight;PPS Insurance;Head of Compliance;2;3;Effective;1;3;6;3;Low;2025-12-20;Yes
+R090;Operational;Third-party service failure;Weak vendor oversight;PPS Investments;Head of IT;2;4;Partially effective;1;4;8;4;Low;2026-12-11;No
+R091;Operational;Third-party service failure;Weak vendor oversight;PPS Healthcare;CFO;5;4;Partially effective;4;4;20;16;Critical;2026-04-26;Yes
+R092;Operational;Third-party service failure;Weak vendor oversight;PPS Group Services;Head of IT;4;3;Partially effective;3;3;12;9;Medium;2026-12-09;No
+R093;Operational;Fraud by staff or members;Control gaps;PPS Insurance;Head of HR;3;5;Effective;1;5;15;5;Medium;2026-02-11;Yes
+R094;Operational;Fraud by staff or members;Control gaps;PPS Investments;CFO;3;5;Partially effective;2;5;15;10;High;2026-01-04;Yes
+R095;Operational;Fraud by staff or members;Control gaps;PPS Healthcare;Head of Distribution;4;3;Effective;2;3;12;6;Medium;2026-03-08;Yes
+R096;Operational;Fraud by staff or members;Control gaps;PPS Group Services;CFO;2;3;Partially effective;1;3;6;3;Low;2026-01-16;Yes
+R097;Operational;Loss of key skills;High staff turnover;PPS Insurance;Head of Distribution;4;4;Effective;2;4;16;8;Medium;2026-01-03;Yes
+R098;Operational;Loss of key skills;High staff turnover;PPS Investments;CFO;5;5;Partially effective;4;5;25;20;Critical;2026-08-14;No
+R099;Operational;Loss of key skills;High staff turnover;PPS Healthcare;Head of Investments;2;3;Effective;1;3;6;3;Low;2026-01-02;Yes
+R100;Operational;Loss of key skills;High staff turnover;PPS Group Services;Head of Investments;5;2;Effective;3;2;10;6;Medium;2026-10-20;No
+R101;Operational;Business continuity failure;Untested recovery plans;PPS Insurance;Head of Claims;4;4;Ineffective;4;4;16;16;Critical;2026-03-20;Yes
+R102;Operational;Business continuity failure;Untested recovery plans;PPS Investments;Head of IT;4;4;Effective;2;4;16;8;Medium;2026-07-28;No
+R103;Operational;Business continuity failure;Untested recovery plans;PPS Healthcare;Head of Claims;3;4;Ineffective;3;4;12;12;High;2026-01-14;Yes
+R104;Operational;Business continuity failure;Untested recovery plans;PPS Group Services;Head of Claims;3;2;Partially effective;2;2;6;4;Low;2026-08-14;No
+R105;Operational;Non-compliance with POPIA;Inconsistent data handling;PPS Insurance;Head of Distribution;3;4;Effective;1;4;12;4;Low;2026-02-19;Yes
+R106;Operational;Non-compliance with POPIA;Inconsistent data handling;PPS Investments;Head of Investments;3;4;Partially effective;2;4;12;8;Medium;2026-02-02;Yes
+R107;Operational;Non-compliance with POPIA;Inconsistent data handling;PPS Healthcare;Head of IT;5;3;Effective;3;3;15;9;Medium;2026-01-22;Yes
+R108;Operational;Non-compliance with POPIA;Inconsistent data handling;PPS Group Services;Head of IT;3;4;Partially effective;2;4;12;8;Medium;2026-08-18;No
+R109;Emerging;Climate-related physical risk;Extreme weather events;PPS Insurance;Head of Claims;5;2;Effective;3;2;10;6;Medium;2026-01-18;Yes
+R110;Emerging;Climate-related physical risk;Extreme weather events;PPS Investments;Head of Investments;4;4;Partially effective;3;4;16;12;High;2026-08-21;No
+R111;Emerging;Climate-related physical risk;Extreme weather events;PPS Healthcare;Head of Actuarial;2;2;Effective;1;2;4;2;Low;2026-03-14;Yes
+R112;Emerging;Climate-related physical risk;Extreme weather events;PPS Group Services;Head of Compliance;2;3;Effective;1;3;6;3;Low;2026-10-02;No
+R113;Emerging;Climate transition risk;Shift in investment valuations;PPS Insurance;Head of Distribution;3;5;Ineffective;3;5;15;15;High;2026-03-23;Yes
+R114;Emerging;Climate transition risk;Shift in investment valuations;PPS Investments;Head of IT;3;5;Partially effective;2;5;15;10;High;2026-01-12;Yes
+R115;Emerging;Climate transition risk;Shift in investment valuations;PPS Healthcare;CFO;4;5;Partially effective;3;5;20;15;High;2026-11-25;No
+R116;Emerging;Climate transition risk;Shift in investment valuations;PPS Group Services;CFO;3;2;Partially effective;2;2;6;4;Low;2026-04-03;Yes
+R117;Emerging;AI and model risk;Unvalidated automated decisions;PPS Insurance;Head of Compliance;3;4;Effective;1;4;12;4;Low;2026-12-09;No
+R118;Emerging;AI and model risk;Unvalidated automated decisions;PPS Investments;Head of IT;5;2;Partially effective;4;2;10;8;Medium;2025-12-17;Yes
+R119;Emerging;AI and model risk;Unvalidated automated decisions;PPS Healthcare;Head of HR;5;3;Ineffective;5;3;15;15;High;2026-08-01;No
+R120;Emerging;AI and model risk;Unvalidated automated decisions;PPS Group Services;Head of HR;4;2;Effective;2;2;8;4;Low;2026-11-12;No
+R121;Emerging;Pandemic resurgence;New infectious disease;PPS Insurance;Head of Compliance;2;3;Partially effective;1;3;6;3;Low;2026-04-26;Yes
+R122;Emerging;Pandemic resurgence;New infectious disease;PPS Investments;Head of Compliance;3;3;Effective;1;3;9;3;Low;2026-01-12;Yes
+R123;Emerging;Pandemic resurgence;New infectious disease;PPS Healthcare;Head of Distribution;4;2;Partially effective;3;2;8;6;Medium;2026-06-03;Yes
+R124;Emerging;Pandemic resurgence;New infectious disease;PPS Group Services;Head of Compliance;4;5;Effective;2;5;20;10;High;2026-03-06;Yes
+R125;Emerging;Load shedding disruption;Power grid instability;PPS Insurance;Head of Investments;4;5;Partially effective;3;5;20;15;High;2026-06-02;Yes
+R126;Emerging;Load shedding disruption;Power grid instability;PPS Investments;Head of IT;2;4;Partially effective;1;4;8;4;Low;2026-05-12;Yes
+R127;Emerging;Load shedding disruption;Power grid instability;PPS Healthcare;Head of IT;4;4;Partially effective;3;4;16;12;High;2025-12-21;Yes
+R128;Emerging;Load shedding disruption;Power grid instability;PPS Group Services;Head of Actuarial;5;4;Effective;3;4;20;12;High;2026-08-26;No
+R129;Emerging;Geopolitical shock;Global trade disruption;PPS Insurance;Head of Compliance;2;4;Partially effective;1;4;8;4;Low;2026-04-16;Yes
+R130;Emerging;Geopolitical shock;Global trade disruption;PPS Investments;Head of IT;2;3;Effective;1;3;6;3;Low;2026-05-07;Yes
+R131;Emerging;Geopolitical shock;Global trade disruption;PPS Healthcare;Head of Actuarial;5;4;Partially effective;4;4;20;16;Critical;2026-05-04;Yes
+R132;Emerging;Geopolitical shock;Global trade disruption;PPS Group Services;Head of Claims;3;3;Partially effective;2;3;9;6;Medium;2026-05-18;Yes
+R133;Emerging;Economic downturn in South Africa;Low growth and unemployment;PPS Insurance;Head of Claims;2;4;Effective;1;4;8;4;Low;2026-08-01;No
+R134;Emerging;Economic downturn in South Africa;Low growth and unemployment;PPS Investments;Head of HR;3;3;Partially effective;2;3;9;6;Medium;2026-07-15;No
+R135;Emerging;Economic downturn in South Africa;Low growth and unemployment;PPS Healthcare;Head of IT;2;5;Partially effective;1;5;10;5;Medium;2026-04-17;Yes
+R136;Emerging;Economic downturn in South Africa;Low growth and unemployment;PPS Group Services;Head of Investments;4;5;Partially effective;3;5;20;15;High;2026-07-09;No
+R137;Emerging;Changes to Prudential Standards;Revised capital rules;PPS Insurance;Head of Investments;5;2;Ineffective;5;2;10;10;High;2025-11-30;Yes
+R138;Emerging;Changes to Prudential Standards;Revised capital rules;PPS Investments;Head of Distribution;4;2;Effective;2;2;8;4;Low;2026-09-17;No
+R139;Emerging;Changes to Prudential Standards;Revised capital rules;PPS Healthcare;Head of Claims;4;5;Effective;2;5;20;10;High;2026-03-05;Yes
+R140;Emerging;Changes to Prudential Standards;Revised capital rules;PPS Group Services;Head of Investments;2;3;Effective;1;3;6;3;Low;2025-12-11;Yes
+R141;Emerging;Talent emigration;Skills shortage in actuarial work;PPS Insurance;Head of IT;5;4;Partially effective;4;4;20;16;Critical;2026-12-06;No
+R142;Emerging;Talent emigration;Skills shortage in actuarial work;PPS Investments;Head of Distribution;3;2;Effective;1;2;6;2;Low;2025-11-22;Yes
+R143;Emerging;Talent emigration;Skills shortage in actuarial work;PPS Healthcare;Head of Compliance;5;2;Effective;3;2;10;6;Medium;2026-06-21;No
+R144;Emerging;Talent emigration;Skills shortage in actuarial work;PPS Group Services;Head of Compliance;2;2;Partially effective;1;2;4;2;Low;2026-03-13;Yes
+R145;Operational;Risk of fraud by staff or members;Control gaps;PPS Healthcare;Head of Investments;4;3;Effective;2;3;12;6;Medium;2026-01-15;Yes
+R146;Operational;Risk of third-party service failure;Weak vendor oversight;PPS Group Services;Head of Distribution;5;3;Effective;3;3;15;9;Medium;2026-02-19;Yes
+R147;Operational;Risk of claims processing errors;Manual processes;PPS Insurance;Head of Actuarial;2;4;Partially effective;1;4;8;4;Low;2026-07-13;No
+R148;Financial;Risk of equity market decline;Market volatility;PPS Insurance;Head of HR;2;5;Effective;1;5;10;5;Medium;2026-05-31;Yes
+R149;Financial;Risk of interest rate movements;Mismatch of assets and liabilities;PPS Investments;Head of HR;2;5;Effective;1;5;10;5;Medium;2026-01-13;Yes
+R150;Strategic;Risk of failure to deliver strategy;Weak execution capacity;PPS Investments;Head of Distribution;2;5;Ineffective;2;5;10;10;High;2026-10-20;No
+R151;Financial;Risk of adverse morbidity experience;Disability claim inflation;PPS Healthcare;Head of HR;3;2;Effective;1;2;6;2;Low;2026-03-06;Yes
+R152;Strategic;Risk of leadership succession gaps;Key-person dependency;PPS Investments;Head of Distribution;4;2;Partially effective;3;2;8;6;Medium;2026-12-09;No
